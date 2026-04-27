@@ -1,4 +1,4 @@
-# Registro de Versiones (Changelog)
-## [v1.0.0]
-Base inicial
-[Issue #1] Migración de archivos de la semana 3 a semana 4.
+## [v1.0.1] - En Proceso
+- [AUDITORÍA DE ROLLBACK]
+- Responsable: Luis Fernando Risco Cruz
+- Descripción: Reversión segura de estilos (Pendiente de detectar commit objetivo en 'develop')
